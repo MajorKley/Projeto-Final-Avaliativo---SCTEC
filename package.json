@@ -1,0 +1,34 @@
+{
+  "name": "projeto-final-avaliativo---sctec",
+  "version": "1.0.0",
+  "description": "T5: Projeto Final Avaliativo - Módulo 01 - Semana 13",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "dev": "tsx src/main.ts",
+    "build": "tsc",
+    "start": "node dist/main.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/MajorKley/Projeto-Final-Avaliativo---SCTEC.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/MajorKley/Projeto-Final-Avaliativo---SCTEC/issues"
+  },
+  "homepage": "https://github.com/MajorKley/Projeto-Final-Avaliativo---SCTEC#readme",
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/pg": "^8.23.1",
+    "tsx": "^4.23.16",
+    "typescript": "^7.1.2"
+  }
+}
